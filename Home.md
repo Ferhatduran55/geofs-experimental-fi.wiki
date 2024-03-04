@@ -1,0 +1,2 @@
+## Welcome to the GeoFS Experimental Flight Interface wiki!
+You are now free to improve your airplanes and edit definitions in geo-fs. You can learn more about the features and roadmap in the project, which was developed for experimental purposes.
